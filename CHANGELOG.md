@@ -57,7 +57,6 @@ All notable changes to this project are listed here. The format follows [Keep a 
 - Folder scans now match tooling folder names case-insensitively, so `NODE_MODULES/`, `__PYCACHE__/` and `.GIT/` are skipped like their lowercase spellings; a mixed-case venv folder is still read unless it holds a `pyvenv.cfg` (#387, by @AshayK003).
 - SG-012 now checks only a URL's hostname, so a clean URL whose path or query mentions a suspicious host is no longer flagged, while shortener and suspicious-TLD hosts are caught however they are cased and with a port, a short path or a trailing dot (#408, by @chakri52).
 - The README is now available in Korean at `docs/translations/README.ko.md`, linked from the "Read this in" line under the badges (#312, by @cardtable).
-- The README has a section, "Keep checking after install", that walks through scanning a third-party skill, accepting reviewed findings, locking, verifying locally and in CI, and what to do when `verify` fails (#181, by @alizaza51p-spec).
 - The README is now available in Japanese at `docs/translations/README.ja.md`, linked from the "Read this in" line under the badges (#311, by @minlee95333).
 - The README is now available in Brazilian Portuguese at `docs/translations/README.pt-BR.md`, linked from the "Read this in" line under the badges (#309, by @z3r4kdev).
 - The README is now available in Hindi at `docs/translations/README.hi.md`, linked from the "Read this in" line under the badges (#315, by @jay23606).

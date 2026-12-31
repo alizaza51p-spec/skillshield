@@ -59,8 +59,6 @@ A small classifier that runs locally, installed as `skillshield[semantic]`, to c
 
 The walkthrough is in the README's [Keep checking after install](README.md#keep-checking-after-install) section (#181).
 
-The walkthrough is in the README's [Keep checking after install](README.md#keep-checking-after-install) section (#181).
-
 ### 6. Runtime guard (#77)
 
 A guard that plugs into agent hooks and checks each tool call while a skill is in use: blocking reads of secret files, writes to agent memory, calls to hosts the skill did not declare, and destructive actions nobody asked for, such as dropping a database or deleting backups (#432). This is the only layer that stops an attack the scanner missed, and the one that makes SkillShield a defence rather than a tripwire.
